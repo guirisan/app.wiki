@@ -4,9 +4,12 @@ Welcome to the app wiki!
 Helpers added:
 http://stackoverflow.com/questions/23396138/laravel-eloquent-model-attributes
 
-## form-validation
+## forms
+### form-validation
 En compte de validar amb javascript i després enviar al servidor i tornar a validar, permitir enviar al servidor i usar $errors per a mostrar els errors a l'usuari. A més amb form::model() podem associar el formulari al model i que els camps mantinguen el valor anterior old()
 
+### mass-upload
+Amb elements els quals els usuaris esperen tractar com a coleccions (images, tasques), **MAI FEM UNA PETICIÓ AL SERVIDOR AMB TOTS ELS ELEMENTS**, sino una petició ajax independent per a cadascun, de tal manera que només hem de tindre la lògica per a pujar una imatge/tasca i reutilitzar-la amb múltiples peticions.
 
 #Polymporhpic relations
 
